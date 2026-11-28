@@ -1546,13 +1546,16 @@ a {
 
 /* Documents & PDF Resource Hub */
 .documents-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
   gap: 24px;
   margin-top: 36px;
 }
 
 .document-card {
+  width: 100%;
+  max-width: 400px;
   background: #fff;
   border: 2px solid #000;
   padding: 26px 20px;

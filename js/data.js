@@ -28,7 +28,7 @@ const INITIAL_PROPERTIES = [
     featured: true,
     typology: "Typology T1, T2 & T3 (Blocks B01, B05, B11, B19, B22, B38)",
     videoUrl: "assets/kazanchis_sales_tour.mp4",
-    pdfBrochure: "assets/Ayat Kazanchis_Brochure Amh V3.pdf",
+    pdfBrochure: "",
     images: [
       "assets/properties/kazanchis_brochure_hero.jpg",
       "assets/properties/kazanchis_aerial_3d.jpg",
@@ -70,7 +70,7 @@ const INITIAL_PROPERTIES = [
     featured: true,
     typology: "Typology T1 & T2 (Units A1, A5, A8, B4, B5)",
     videoUrl: "assets/property_tour_1.mp4",
-    pdfBrochure: "assets/Ayat Kazanchis_Brochure Amh V3.pdf",
+    pdfBrochure: "",
     images: [
       "assets/properties/kazanchis_brochure_render2.jpg",
       "assets/properties/kazanchis_brochure_street.jpg",
@@ -110,7 +110,7 @@ const INITIAL_PROPERTIES = [
     featured: true,
     typology: "Typology T1 & T3 (Corner Units B6 140m² / B5 160m²)",
     videoUrl: "assets/kazanchis_sales_tour.mp4",
-    pdfBrochure: "assets/Ayat Kazanchis_Brochure Amh V3.pdf",
+    pdfBrochure: "",
     images: [
       "assets/properties/kazanchis_aerial_3d.jpg",
       "assets/properties/kazanchis_brochure_interior.jpg",
@@ -149,7 +149,7 @@ const INITIAL_PROPERTIES = [
     featured: false,
     typology: "Typology T1, T2 & T3 (Units B2 55m², B3 60m², B4 60m²)",
     videoUrl: "assets/property_tour_2.mp4",
-    pdfBrochure: "assets/Ayat Kazanchis_Brochure Amh V3.pdf",
+    pdfBrochure: "",
     images: [
       "assets/properties/kazanchis_tower_view.jpg",
       "assets/properties/kazanchis_brochure_overview.jpg",
@@ -186,7 +186,7 @@ const INITIAL_PROPERTIES = [
     featured: true,
     typology: "Deluxe 1BR (67m², 72m²), Executive Suite 1BR (94m²), Executive Suite 2BR (125m²)",
     videoUrl: "assets/site_progress_1.mp4",
-    pdfBrochure: "assets/Revised Product Knowledge Final.pdf",
+    pdfBrochure: "",
     images: [
       "assets/properties/kazanchis_city_center_building.jpg",
       "assets/properties/kazanchis_street_lifestyle.jpg",
@@ -224,7 +224,7 @@ const INITIAL_PROPERTIES = [
     featured: true,
     typology: "Typologies A, B, C, H & Grand Mall Mixed-Use",
     videoUrl: "assets/property_tour_2.mp4",
-    pdfBrochure: "assets/Revised Product Knowledge Final.pdf",
+    pdfBrochure: "",
     images: [
       "assets/properties/cmc_grand_mall_render.jpg",
       "assets/properties/cmc_building_exterior.jpg",
@@ -264,7 +264,7 @@ const INITIAL_PROPERTIES = [
     featured: false,
     typology: "Typology SP1, SP2, SP3 & Typical Floors",
     videoUrl: "assets/site_progress_2.mp4",
-    pdfBrochure: "assets/Revised Product Knowledge Final.pdf",
+    pdfBrochure: "",
     images: [
       "assets/properties/cmc_floorplan_2bed.jpg",
       "assets/properties/cmc_building_exterior.jpg",
@@ -301,7 +301,7 @@ const INITIAL_PROPERTIES = [
     featured: true,
     typology: "Typology Duplex (DP 01-12) & 4-Bedroom (CB-28-A, CB-27-A)",
     videoUrl: "assets/property_tour_3.mp4",
-    pdfBrochure: "assets/Revised Product Knowledge Final.pdf",
+    pdfBrochure: "",
     images: [
       "assets/properties/cmc_typology_duplex.jpg",
       "assets/properties/cmc_typology_a.jpg",
@@ -340,7 +340,7 @@ const INITIAL_PROPERTIES = [
     featured: true,
     typology: "Block A, B, C, D, E, F (Typology A, B, C&D, E, F)",
     videoUrl: "assets/site_progress_3.mp4",
-    pdfBrochure: "assets/Revised Product Knowledge Final.pdf",
+    pdfBrochure: "",
     images: [
       "assets/properties/hill_bottom_aerial.jpg",
       "assets/properties/hill_bottom_site_plan.jpg",
@@ -380,7 +380,7 @@ const INITIAL_PROPERTIES = [
     featured: false,
     typology: "Typology A & Block B (Units 7 & 8)",
     videoUrl: "assets/property_tour_1.mp4",
-    pdfBrochure: "assets/Revised Product Knowledge Final.pdf",
+    pdfBrochure: "",
     images: [
       "assets/properties/hill_bottom_commercial.jpg",
       "assets/properties/hill_bottom_typology_b.jpg",
@@ -417,7 +417,7 @@ const INITIAL_PROPERTIES = [
     featured: true,
     typology: "Units A01–A08 & B01–B07 Floor Plan Configurations",
     videoUrl: "assets/property_tour_2.mp4",
-    pdfBrochure: "assets/Revised Product Knowledge Final.pdf",
+    pdfBrochure: "",
     images: [
       "assets/properties/bel_air_render.jpg",
       "assets/properties/bel_air_floorplan.jpg",
@@ -456,7 +456,7 @@ const INITIAL_PROPERTIES = [
     featured: false,
     typology: "5 Distinct Blocks (Block 1, 2, 3, 4, 5)",
     videoUrl: "assets/property_tour_3.mp4",
-    pdfBrochure: "assets/Revised Product Knowledge Final.pdf",
+    pdfBrochure: "",
     images: [
       "assets/properties/meri1_site_plan.jpg",
       "assets/properties/meri1_block_plan.jpg",
@@ -494,7 +494,7 @@ const INITIAL_PROPERTIES = [
     featured: false,
     typology: "Block D, Block E & Block F",
     videoUrl: "assets/site_progress_1.mp4",
-    pdfBrochure: "assets/Revised Product Knowledge Final.pdf",
+    pdfBrochure: "",
     images: [
       "assets/properties/lina_zone8_site.jpg",
       "assets/Carousel_B.jpg",
@@ -531,7 +531,7 @@ const INITIAL_PROPERTIES = [
     featured: true,
     typology: "Retail Boutiques, Bank Branches, Supermarkets, Cafes, Clinics",
     videoUrl: "assets/site_progress_2.mp4",
-    pdfBrochure: "assets/Revised Product Knowledge Final.pdf",
+    pdfBrochure: "",
     images: [
       "assets/properties/commercial_shops_3d.jpg",
       "assets/properties/commercial_mall_interior.jpg",
@@ -570,7 +570,7 @@ const INITIAL_PROPERTIES = [
     featured: true,
     typology: "CMC G4 (84m², 128m², 146m²), Zone 2 (83m², 127m²), Kazanchis (67m², 72m², 125m²)",
     videoUrl: "assets/property_tour_1.mp4",
-    pdfBrochure: "assets/Revised Product Knowledge Final.pdf",
+    pdfBrochure: "",
     images: [
       "assets/photo_2026-11-15_09-25-37.jpg",
       "assets/properties/cmc_building_exterior.jpg",
